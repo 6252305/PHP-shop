@@ -1,0 +1,5 @@
+Options -Indexes
+<FilesMatch "\.(php|php\.|php3|php4|phtml|pl|py|jsp|asp|aspx|cgi|sh|bash)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
